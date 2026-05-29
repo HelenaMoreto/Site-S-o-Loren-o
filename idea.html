@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Associação de Desenvolvimento Comunitário de São Lourenço</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ideia.css">
+</head>
+<body>
+
+<!-- ============================================================ NAV -->
+<nav class="nav" id="nav">
+    
+    <div class="nav-logo">
+        <img 
+            src="./img/99c1d44c-fea1-482a-a43e-a12a4a5f1b39.jpg" 
+            alt="Logo"
+            class="nav-logo-icon"
+        >
+
+        <div class="nav-logo-text">
+            São Lourenço
+            <span>Associação Comunitária</span>
+        </div>
+    </div>
+
+
+  <ul class="nav-links">
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#projetos">Projetos</a></li>
+    <li><a href="#galeria">Galeria</a></li>
+    <li><a href="#noticias">Notícias</a></li>
+    <li><a href="#contato" class="nav-cta">Participe</a></li>
+  </ul>
+  <div class="nav-hamburger" onclick="toggleMenu()" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-menu-close" onclick="toggleMenu()">✕</button>
+  <a href="#sobre" onclick="toggleMenu()">Sobre</a>
+  <a href="#projetos" onclick="toggleMenu()">Projetos</a>
+  <a href="#galeria" onclick="toggleMenu()">Galeria</a>
+  <a href="#noticias" onclick="toggleMenu()">Notícias</a>
+  <a href="#contato" onclick="toggleMenu()">Contato</a>
+</div>
+
+<!-- ============================================================ HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-bg"></div>
+  <div class="hero-sunray"></div>
+
+  <div class="hero-content">
+    <div class="hero-text">
+      <div class="hero-badge">Itamarati de Minas · MG</div>
+      <h1 class="hero-title">
+        Desenvolvendo pessoas,<br>
+        <em>fortalecendo</em> a comunidade e<br>
+        valorizando as raízes de São Lourenço.
+      </h1>
+      <p class="hero-subtitle">
+        A Associação de Desenvolvimento Comunitário de São Lourenço atua com iniciativas sociais, culturais, ambientais e turísticas, promovendo transformação real na comunidade rural de Itamarati de Minas.
+      </p>
+      <div class="hero-actions">
+        <a href="#sobre" class="btn-primary">Conheça nossa história ↓</a>
+        <a href="#projetos" class="btn-outline">Ver projetos</a>
+      </div>
+    </div>
+
+    <div class="hero-glass-card">
+      <div class="glass-card-title">Nossa Missão</div>
+      <div class="glass-card-sub">Desenvolvimento · Cultura · Natureza</div>
+      <p style="font-size:0.88rem; color:rgba(245,240,232,0.75); line-height:1.8; font-weight:300;">
+        Unir moradores, valorizar a identidade rural e construir um futuro sustentável para a comunidade de São Lourenço.
+      </p>
+      <div class="glass-stats">
+        <div class="glass-stat">
+          <span class="glass-stat-number">500+</span>
+          <span class="glass-stat-label">Árvores plantadas</span>
+        </div>
+        <div class="glass-stat">
+          <span class="glass-stat-number">2021</span>
+          <span class="glass-stat-label">Ano de fundação</span>
+        </div>
+        <div class="glass-stat">
+          <span class="glass-stat-number">4+</span>
+          <span class="glass-stat-label">Projetos ativos</span>
+        </div>
+        <div class="glass-stat">
+          <span class="glass-stat-number">∞</span>
+          <span class="glass-stat-label">Impacto humano</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint">role para descobrir</div>
+</section>
+
+<!-- Wave -->
+<div class="wave-divider">
+<svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+  <path d="M0,60 C240,20 480,80 720,50 C960,20 1200,70 1440,40 L1440,80 L0,80 Z" fill="#faf7f2"/>
+</svg>
+</div>
+
+<!-- ============================================================ IMPACT -->
+<section class="impact" id="impacto">
+  <div style="max-width:1200px; margin:0 auto;">
+    <div class="section-eyebrow">Nosso impacto</div>
+    <h2 class="section-title">Raízes que <em>transformam</em></h2>
+    <p class="section-subtitle">Cada iniciativa fortalece o tecido social de São Lourenço, gerando pertencimento, preservação e desenvolvimento genuíno.</p>
+
+    <div class="impact-grid">
+      <div class="impact-card">
+        <div class="impact-icon">🌳</div>
+        <div class="impact-number">+500</div>
+        <div class="impact-label">Árvores plantadas em ação ambiental comunitária</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-icon">🎉</div>
+        <div class="impact-number">Diversos</div>
+        <div class="impact-label">Eventos culturais e comunitários realizados com sucesso</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-icon">🤝</div>
+        <div class="impact-number">Múltiplas</div>
+        <div class="impact-label">Parcerias com poder público e comércio local estabelecidas</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-icon">🏘️</div>
+        <div class="impact-number">Ativa</div>
+        <div class="impact-label">Comunidade engajada e mobilizada para um futuro melhor</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Wave -->
+<div class="wave-divider">
+<svg viewBox="0 0 1440 100" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+  <path d="M0,40 C360,100 720,0 1080,60 C1260,90 1380,30 1440,50 L1440,100 L0,100 Z" fill="#ede5d8"/>
+</svg>
+</div>
+<!-- ============================================================ ABOUT -->
+<section class="about" id="sobre">
+  <div class="about-grid">
+    <div class="about-image-wrap">
+      <div class="about-image-main">
+        <div style="width:100%;height:100%;background:url('https://images.unsplash.com/photo-1448375240586-882707db888b?w=800&q=80') center/cover;"></div>
+      </div>
+      <div class="about-image-accent">
+        <div class="about-accent-year">2021</div>
+        <div class="about-accent-label">Ano de fundação</div>
+      </div>
+    </div>
+
+    <div class="about-text">
+      <div class="section-eyebrow">Nossa história</div>
+      <h2 class="section-title">Sobre a <em>Associação</em></h2>
+      <p class="about-lead">
+        A Associação de Desenvolvimento Comunitário de São Lourenço nasceu da união de moradores com um propósito claro: melhorar a realidade da comunidade por meio da ação coletiva.
+      </p>
+      <p class="about-lead" style="margin-bottom:40px;">
+        Tudo começou em 2021, com iniciativas de mobilização social que deram origem a projetos ambientais, culturais e de desenvolvimento local.
+      </p>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot">🌱</div>
+          <div class="timeline-content">
+            <div class="timeline-label">Marco inicial · 2021</div>
+            <div class="timeline-title">Projeto "Plantando Esperança"</div>
+            <div class="timeline-text">O plantio de aproximadamente 500 árvores marcou o início do movimento, em um gesto simbólico de solidariedade e preservação ambiental que uniu toda a comunidade.</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot">🏛️</div>
+          <div class="timeline-content">
+            <div class="timeline-label">Conquista importante · 2022</div>
+            <div class="timeline-title">Inauguração da Sede</div>
+            <div class="timeline-text">Em 2022, foi inaugurada a sede da associação, instalada em uma antiga escola revitalizada — um espaço que hoje abriga sonhos, projetos e encontros comunitários.</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot">🎊</div>
+          <div class="timeline-content">
+            <div class="timeline-label">Expansão · 2023–hoje</div>
+            <div class="timeline-title">Festival e Novos Horizontes</div>
+            <div class="timeline-text">Lançamento do Festival Gastronômico "Sabores e Raízes" e expansão das ações educativas e culturais na comunidade.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================ WHAT WE DO -->
+<section class="what-we-do" id="oque-fazemos">
+  <div style="max-width:1200px; margin:0 auto; text-align:center;">
+    <div class="section-eyebrow" style="justify-content:center;">Áreas de atuação</div>
+    <h2 class="section-title">O que <em>fazemos</em></h2>
+    <p class="section-subtitle" style="margin:0 auto 0;">Atuamos de forma integrada, conectando pessoas, natureza e cultura para o florescimento da comunidade.</p>
+  </div>
+  <div class="services-grid" style="max-width:1200px; margin:60px auto 0;">
+    <div class="service-card">
+      <div class="service-icon">🏘️</div>
+      <div class="service-name">Desenvolvimento Comunitário</div>
+      <div class="service-desc">Mobilização social, fortalecimento de vínculos e construção de uma comunidade resiliente e unida.</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🎭</div>
+      <div class="service-name">Valorização Cultural</div>
+      <div class="service-desc">Preservação e celebração das tradições, gastronomia e identidade cultural do povo de São Lourenço.</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🌄</div>
+      <div class="service-name">Turismo Local</div>
+      <div class="service-desc">Promoção do turismo rural sustentável, revelando as belezas naturais e culturais da região.</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🌱</div>
+      <div class="service-name">Sustentabilidade Ambiental</div>
+      <div class="service-desc">Plantio de árvores, educação ambiental e iniciativas de preservação do ecossistema local.</div>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">💡</div>
+      <div class="service-name">Capacitação e Oportunidades</div>
+      <div class="service-desc">Formação, qualificação e geração de oportunidades para os moradores da comunidade rural.</div>
+    </div>
+  </div>
+</section>
+
+<!-- Wave -->
+<div class="wave-divider">
+<svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+  <path d="M0,30 C200,80 500,10 800,50 C1100,90 1300,20 1440,45 L1440,80 L0,80 Z" fill="#faf7f2"/>
+</svg>
+</div>
+
+
+<!-- Wave -->
+<div class="wave-divider">
+<svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+  <path d="M0,60 C300,10 600,80 900,40 C1100,15 1300,65 1440,35 L1440,80 L0,80 Z" fill="#ede5d8"/>
+</svg>
+</div>
+<!-- ============================================================ FUTURE -->
+<section class="future" id="futuro">
+  <div style="max-width:1200px; margin:0 auto; text-align:center;">
+    <div class="section-eyebrow">Horizonte</div>
+    <h2 class="section-title">Projetos em andamento <em>e futuros</em></h2>
+    <p class="section-subtitle">O futuro de São Lourenço está sendo escrito agora, com as mãos e os sonhos de sua gente.</p>
+  </div>
+
+  <div class="future-grid" style="max-width:1200px; margin:60px auto 0;">
+    <div class="future-card">
+      <span class="future-card-icon">🏕️</span>
+      <div class="future-card-tag">Em desenvolvimento</div>
+      <div class="future-card-title">Turismo Rural</div>
+      <div class="future-card-text">Criação de roteiros ecoturísticos, trilhas interpretativas e experiências imersivas que convidam visitantes a descobrir a autenticidade e a beleza natural de São Lourenço.</div>
+    </div>
+    <div class="future-card">
+      <span class="future-card-icon">🧺</span>
+      <div class="future-card-tag">Planejamento</div>
+      <div class="future-card-title">Fortalecimento da Produção Local</div>
+      <div class="future-card-text">Apoio aos produtores rurais, feiras de agricultores e criação de canais de comercialização que valorizam o produto local e sustentam a economia da comunidade.</div>
+    </div>
+    <div class="future-card">
+      <span class="future-card-icon">🏆</span>
+      <div class="future-card-tag">Em andamento</div>
+      <div class="future-card-title">Cultura e Reconhecimento</div>
+      <div class="future-card-text">Mapeamento cultural, registro de histórias, criação de acervo comunitário e projetos de reconhecimento da identidade singular de São Lourenço e seu povo.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ PROJECTS -->
+<section class="projects" id="projetos">
+  <div style="max-width:1200px; margin:0 auto;">
+    <div class="section-eyebrow">Iniciativas</div>
+    <h2 class="section-title">Nossos <em>projetos</em></h2>
+    <p class="section-subtitle">Cada projeto nasce da escuta da comunidade e do desejo coletivo de construir algo maior.</p>
+
+    <div class="projects-grid">
+      <div class="project-card featured">
+        <div class="project-image">
+          <div class="project-image-bg img-festival"></div>
+          <div class="project-category">🍽️ Cultura & Gastronomia</div>
+        </div>
+        <div class="project-body">
+          <div class="project-title">Festival Gastronômico<br>"Sabores e Raízes"</div>
+          <p class="project-desc">Um festival que celebra a rica herança culinária de São Lourenço, reunindo produtores locais, famílias e visitantes em torno da tradição e do sabor autêntico do campo. Um encontro que fortalece a economia local e perpetua receitas centenárias.</p>
+          <a href="#contato" class="project-link">Saiba mais</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <div class="project-image-bg img-plantio"></div>
+          <div class="project-category">🌱 Ambiental</div>
+        </div>
+        <div class="project-body">
+          <div class="project-title">Projeto Plantando Esperança</div>
+          <p class="project-desc">O projeto pioneiro da associação: o plantio de 500+ árvores nativas como gesto de cuidado com a terra e com as gerações futuras.</p>
+          <a href="#contato" class="project-link">Saiba mais</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <div class="project-image-bg img-edu"></div>
+          <div class="project-category">📚 Educação</div>
+        </div>
+        <div class="project-body">
+          <div class="project-title">Ações Educativas e Culturais</div>
+          <p class="project-desc">Parcerias com escolas, oficinas criativas e atividades que fortalecem o aprendizado e o senso de pertencimento cultural.</p>
+          <a href="#contato" class="project-link">Saiba mais</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <div class="project-image-bg img-capac"></div>
+          <div class="project-category">💡 Capacitação</div>
+        </div>
+        <div class="project-body">
+          <div class="project-title">Capacitações e Desenvolvimento</div>
+          <p class="project-desc">Formações profissionais e pessoais que abrem portas para moradores locais, gerando renda e autonomia na comunidade.</p>
+          <a href="#contato" class="project-link">Saiba mais</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Wave dark -->
+<div class="wave-divider">
+<svg viewBox="0 0 1440 100" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+  <path d="M0,50 C200,10 450,90 720,45 C950,5 1200,80 1440,30 L1440,100 L0,100 Z" fill="#1a2e18"/>
+</svg>
+</div>
+
+
+
+<!-- Wave from dark -->
+<div class="wave-divider" style="background:#1a2e18;">
+<svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+  <path d="M0,40 C360,80 720,0 1080,50 C1260,80 1380,20 1440,45 L1440,80 L0,80 Z" fill="#faf7f2"/>
+</svg>
+</div>
+
+<!-- ============================================================ PARTNERS -->
+<section class="partners" id="parceiros">
+  <div style="max-width:1200px; margin:0 auto; text-align:center;">
+    <div class="section-eyebrow" style="justify-content:center;">Quem nos apoia</div>
+    <h2 class="section-title">Nossos <em>parceiros</em></h2>
+    <p class="section-subtitle" style="margin:0 auto 0;">Junto com parceiros do poder público, comércio e comunidade, construímos transformação real.</p>
+  </div>
+  <div class="partners-grid" style="max-width:1100px; margin:60px auto 0;">
+    <div class="partner-card">
+      <div class="partner-icon">🏛️</div>
+      <div class="partner-name">Prefeitura de Itamarati de Minas</div>
+      <div class="partner-type">Poder Público</div>
+    </div>
+    <div class="partner-card">
+      <div class="partner-icon">🏪</div>
+      <div class="partner-name">Comércio Local</div>
+      <div class="partner-type">Parceiro Econômico</div>
+    </div>
+    <div class="partner-card">
+      <div class="partner-icon">🌾</div>
+      <div class="partner-name">Comunidade Rural</div>
+      <div class="partner-type">Força Motriz</div>
+    </div>
+    <div class="partner-card">
+      <div class="partner-icon">🤲</div>
+      <div class="partner-name">Instituições e Apoiadores</div>
+      <div class="partner-type">Apoio Institucional</div>
+    </div>
+  </div>
+</section>
+
+<!-- Wave -->
+<div class="wave-divider">
+<svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+  <path d="M0,20 C300,70 600,10 900,55 C1100,85 1300,15 1440,40 L1440,80 L0,80 Z" fill="#ede5d8"/>
+</svg>
+</div>
+
+<!-- ============================================================ GALLERY -->
+<section class="gallery" id="galeria">
+  <div style="max-width:1200px; margin:0 auto;">
+    <div class="section-eyebrow">Momentos</div>
+    <h2 class="section-title">Nossa <em>galeria</em></h2>
+    <p class="section-subtitle">Imagens que contam a história viva da comunidade de São Lourenço.</p>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <div class="gallery-img gimg-1" style="border-radius:var(--radius-md);"></div>
+        <div class="gallery-overlay"><span class="gallery-caption">Plantio de árvores</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-img gimg-2" style="border-radius:var(--radius-md);"></div>
+        <div class="gallery-overlay"><span class="gallery-caption">Festival gastronômico</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-img gimg-3" style="border-radius:var(--radius-md);"></div>
+        <div class="gallery-overlay"><span class="gallery-caption">Ações educativas</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-img gimg-4" style="border-radius:var(--radius-md);"></div>
+        <div class="gallery-overlay"><span class="gallery-caption">Paisagem rural</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-img gimg-5" style="border-radius:var(--radius-md);"></div>
+        <div class="gallery-overlay"><span class="gallery-caption">Sustentabilidade</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-img gimg-6" style="border-radius:var(--radius-md);"></div>
+        <div class="gallery-overlay"><span class="gallery-caption">Encontros comunitários</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-img gimg-7" style="border-radius:var(--radius-md);"></div>
+        <div class="gallery-overlay"><span class="gallery-caption">Natureza preservada</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-img gimg-8" style="border-radius:var(--radius-md);"></div>
+        <div class="gallery-overlay"><span class="gallery-caption">Projetos em andamento</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Wave -->
+<div class="wave-divider">
+<svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+  <path d="M0,50 C180,10 450,80 720,35 C950,0 1200,70 1440,30 L1440,80 L0,80 Z" fill="#faf7f2"/>
+</svg>
+</div>
+
+<!-- ============================================================ NEWS -->
+<section class="news" id="noticias">
+  <div style="max-width:1200px; margin:0 auto;">
+    <div class="section-eyebrow">Notícias</div>
+    <h2 class="section-title">Acontecendo em <em>São Lourenço</em></h2>
+    <p class="section-subtitle">Acompanhe as últimas novidades e histórias da nossa comunidade.</p>
+
+    <div class="news-grid">
+      <div class="news-card">
+        <div class="news-image">
+          <div class="news-image-bg img-festival"></div>
+          <span class="news-date">2024</span>
+        </div>
+        <div class="news-body">
+          <div class="news-tag">🎊 Evento</div>
+          <div class="news-title">Festival Gastronômico movimenta comunidade</div>
+          <div class="news-excerpt">Edição do Festival Sabores e Raízes reuniu moradores, produtores e visitantes em uma celebração da gastronomia e cultura rural.</div>
+        </div>
+      </div>
+
+      <div class="news-card">
+        <div class="news-image">
+          <div class="news-image-bg img-edu"></div>
+          <span class="news-date">2024</span>
+        </div>
+        <div class="news-body">
+          <div class="news-tag">📚 Educação</div>
+          <div class="news-title">Ações educativas com escolas locais</div>
+          <div class="news-excerpt">Parceria com escolas da região leva projetos ambientais e culturais para crianças e jovens da comunidade.</div>
+        </div>
+      </div>
+
+      <div class="news-card">
+        <div class="news-image">
+          <div class="news-image-bg img-rural"></div>
+          <span class="news-date">2024</span>
+        </div>
+        <div class="news-body">
+          <div class="news-tag">🌱 Projetos</div>
+          <div class="news-title">Novos projetos em desenvolvimento</div>
+          <div class="news-excerpt">A associação anuncia novos projetos de turismo rural e fortalecimento da produção local para os próximos meses.</div>
+        </div>
+      </div>
+
+      <div class="news-card">
+        <div class="news-image">
+          <div class="news-image-bg img-capac"></div>
+          <span class="news-date">2024</span>
+        </div>
+        <div class="news-body">
+          <div class="news-tag">💡 Capacitação</div>
+          <div class="news-title">Capacitações e iniciativas comunitárias</div>
+          <div class="news-excerpt">Oficinas de formação profissional e empreendedorismo rural beneficiam moradores da comunidade de São Lourenço.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Wave -->
+<div class="wave-divider">
+<svg viewBox="0 0 1440 100" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+  <path d="M0,30 C300,90 600,5 900,60 C1100,100 1300,20 1440,50 L1440,100 L0,100 Z" fill="#2d4a2a" opacity="0.9"/>
+  <path d="M0,55 C400,10 700,80 1000,45 C1200,20 1380,70 1440,50 L1440,100 L0,100 Z" fill="#1a2e18"/>
+</svg>
+</div>
+
+<!-- ============================================================ CTA -->
+<section class="cta" id="participe">
+  <div class="cta-content">
+    <div class="section-eyebrow">Faça parte</div>
+    <h2 class="section-title">Junte-se a nós e <em>transforme</em></h2>
+    <p class="section-subtitle">São Lourenço se constrói com a presença e o amor de cada pessoa. Há um espaço esperando por você.</p>
+
+    <div class="cta-options">
+      <div class="cta-option">
+        <span class="cta-option-icon"></span>
+        <div class="cta-option-title">Seja Voluntário</div>
+        <div class="cta-option-text">Doe seu tempo e talento para projetos que fazem a diferença na vida das pessoas.</div>
+      </div>
+      <div class="cta-option">
+        <span class="cta-option-icon"></span>
+        <div class="cta-option-title">Apoie os Projetos</div>
+        <div class="cta-option-text">Contribua financeiramente ou com recursos para que nossas iniciativas ganhem ainda mais força.</div>
+      </div>
+      <div class="cta-option">
+        <span class="cta-option-icon"></span>
+        <div class="cta-option-title">Seja Parceiro</div>
+        <div class="cta-option-text">Empresas e instituições que querem fazer parte de algo real e significativo.</div>
+      </div>
+      <div class="cta-option">
+        <span class="cta-option-icon"></span>
+        <div class="cta-option-title">Participe dos Eventos</div>
+        <div class="cta-option-text">Venha aos festivais, encontros e ações comunitárias. Cada presença alimenta o movimento.</div>
+      </div>
+    </div>
+
+    <div style="margin-top:48px;">
+      <a href="#contato" class="btn-primary" style="font-size:0.95rem; padding:16px 40px;">Entrar em contato ↓</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ CONTACT -->
+<section class="contact" id="contato">
+  <!-- Floating leaves -->
+  <div class="leaf">🍃</div>
+  <div class="leaf">🌿</div>
+  <div class="leaf">🍂</div>
+  <div class="leaf">🌱</div>
+
+  <div class="contact-inner">
+    <div style="text-align:center; margin-bottom:16px;">
+      <div class="section-eyebrow" style="justify-content:center;">Fale conosco</div>
+      <h2 class="section-title">Conecte-se com <em style="color:var(--sage);">São Lourenço</em></h2>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info-card">
+        <div class="contact-info-title">Venha nos visitar</div>
+        <div class="contact-info-sub">Comunidade rural · Itamarati de Minas</div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">📍</div>
+          <div>
+            <div class="contact-detail-label">Localização</div>
+            <div class="contact-detail-value">Comunidade de São Lourenço<br>Itamarati de Minas / MG</div>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">📞</div>
+          <div>
+            <div class="contact-detail-label">WhatsApp</div>
+            <div class="contact-detail-value">
+              <a href="https://wa.me/5532984238418">(32) 98423-8418</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">📸</div>
+          <div>
+            <div class="contact-detail-label">Instagram</div>
+            <div class="contact-detail-value">
+              <a href="https://instagram.com/visitesaolourenco_itamarati" target="_blank">@visitesaolourenco_itamarati</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">👥</div>
+          <div>
+            <div class="contact-detail-label">Facebook</div>
+            <div class="contact-detail-value">
+              <a href="#" target="_blank">Associação São Lourenço</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-row">
+          <div class="social-btn" title="WhatsApp">💬</div>
+          <div class="social-btn" title="Instagram">📸</div>
+          <div class="social-btn" title="Facebook">👥</div>
+        </div>
+      </div>
+
+      <div class="contact-form-card">
+        <div class="contact-form-title">Envie uma mensagem</div>
+
+        <div class="form-group">
+          <label class="form-label" for="nome">Seu nome</label>
+          <input class="form-input" type="text" id="nome" placeholder="Como você se chama?">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="email">E-mail</label>
+          <input class="form-input" type="email" id="email" placeholder="seu@email.com">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="assunto">Assunto</label>
+          <input class="form-input" type="text" id="assunto" placeholder="Como podemos ajudar?">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="mensagem">Mensagem</label>
+          <textarea class="form-textarea" id="mensagem" placeholder="Escreva sua mensagem aqui..."></textarea>
+        </div>
+        <button class="form-submit" type="button">Enviar mensagem →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer bottom -->
+  <div class="footer-bottom">
+    <div class="footer-bottom-inner">
+      <div class="footer-copy">© 2024 Associação de Desenvolvimento Comunitário de São Lourenço · Itamarati de Minas, MG</div>
+      <div class="footer-links">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+function toggleMenu() {
+  const menu = document.getElementById('mobileMenu');
+  menu.classList.toggle('open');
+}
+
+// Gallery items hover fix for div-based images
+document.querySelectorAll('.gallery-item').forEach(item => {
+  item.addEventListener('mouseenter', function() {
+    const img = this.querySelector('[class*="gimg-"]');
+    if (img) img.style.transform = 'scale(1.05)';
+    const overlay = this.querySelector('.gallery-overlay');
+    if (overlay) overlay.style.opacity = '1';
+  });
+  item.addEventListener('mouseleave', function() {
+    const img = this.querySelector('[class*="gimg-"]');
+    if (img) img.style.transform = 'scale(1)';
+    const overlay = this.querySelector('.gallery-overlay');
+    if (overlay) overlay.style.opacity = '0';
+  });
+});
+
+// Fix gallery item structure for CSS hover to work on div-based images
+document.querySelectorAll('.gallery-item').forEach(item => {
+  const imgDiv = item.querySelector('div[class*="gimg-"]');
+  if (imgDiv) {
+    imgDiv.style.transition = 'transform 0.5s ease';
+  }
+});
+
+// Scroll-based nav opacity
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 50) {
+    nav.style.background = 'rgba(10,24,10,0.95)';
+  } else {
+    nav.style.background = 'rgba(26,46,24,0.85)';
+  }
+});
+
+// Intersection Observer for fade-in
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.style.opacity = '1';
+      e.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.impact-card, .service-card, .project-card, .future-card, .news-card, .partner-card').forEach(el => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(24px)';
+  el.style.transition = 'opacity 0.6s ease, transform 0.6s ease, box-shadow 0.4s ease';
+  observer.observe(el);
+});
+</script>
+</body>
+</html>
